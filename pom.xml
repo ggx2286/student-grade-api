@@ -13,7 +13,7 @@
         <java.version>17</java.version>
         <sonar.organization>ghala</sonar.organization>
         <sonar.host.url>https://sonarcloud.io</sonar.host.url>
-        <sonar.projectKey>ggx2286_student-grade-api</sonar.projectKey>
+        <sonar.projectKey>SONAR_PROJECT_KEY_PLACEHOLDER</sonar.projectKey>
     </properties>
     <dependencies>
         <dependency>
